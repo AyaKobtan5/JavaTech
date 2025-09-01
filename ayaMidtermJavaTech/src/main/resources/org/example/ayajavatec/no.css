@@ -1,0 +1,73 @@
+/* General Styles for the AnchorPane Background */
+.root {
+    -fx-background-color: #e6f0ff;
+}
+
+/* ImageView Styles */
+
+
+/* VBox Container Styling */
+.vbox {
+    -fx-padding: 10;
+    -fx-spacing: 5;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 5;
+}
+
+/* Label Styling */
+.label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+/* Error Label Styling */
+.label-error {
+    -fx-text-fill: #ff6347; /* Tomato Red for errors */
+    -fx-font-style: italic;
+}
+
+/* Quantity Labels */
+.label-quantity {
+    -fx-text-fill: #808080; /* Grey Text */
+    -fx-font-style: italic;
+}
+
+/* Description Text Styling */
+.label {
+    -fx-fill: #000000;
+    -fx-font-size: 14px;
+    -fx-wrapping-width: 830px;
+}
+
+/* Buttons Styling */
+.button {
+    -fx-background-color: #5c6bc0; /* Indigo */
+    -fx-text-fill: #ffffff;
+    -fx-border-color: transparent;
+    -fx-border-radius: 5;
+
+}
+
+
+
+.button:hover {
+    -fx-background-color: #3949ab;
+}
+
+
+
+/* Spinner Styling */
+.spinner {
+    -fx-border-color: #bdbdbd;
+}
+
+/* Back Button Specific Style */
+.button-back {
+    -fx-background-color: #9e9e9e; /* Grey */
+    -fx-text-fill: #fff;
+}
+
+.button-back:hover {
+    -fx-background-color: #757575; /* Darker Grey */
+}

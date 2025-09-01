@@ -1,0 +1,60 @@
+/* General Background Styles */
+.root {
+    -fx-font-family: "Arial"; /* Default font for the whole application */
+    -fx-background-color: #f4f4f4; /* Light grey, suitable for a clean, modern look */
+}
+
+/* Panel Styles */
+.border-pane {
+    -fx-background-color: #f0f0f0; /* Light grey for the main layout background */
+}
+
+.anchor-pane {
+    -fx-background-color: #eaeaea; /* Slightly darker grey for the left navigation panel */
+}
+
+.anchor-pane-top {
+    -fx-background-color: #3a3f44; /* Dark grey for the top bar to make text and icons pop */
+}
+
+/* Hyperlink Styles */
+.hyperlink {
+    -fx-text-fill: #ffffff; /* Vibrant blue for hyperlink text, gives a tech vibe */
+    -fx-font-size: 18px; /* Increased font size for better readability */
+    -fx-underline: false; /* Default state without underline */
+}
+
+.hyperlink:hover {
+    -fx-text-fill: #ff0000; /* Slightly lighter blue on hover */
+    -fx-underline: true; /* Underline on hover to highlight active selection */
+}
+
+/* Label Styles */
+.label {
+    -fx-text-fill: white; /* White text to contrast the dark top bar */
+    -fx-font-size: 18px; /* Uniform font size for all labels */
+}
+
+/* Button Styles */
+.button {
+    -fx-background-color: #ff7043; /* Muted red-orange for buttons, less aggressive than pure red */
+    -fx-text-fill: white; /* White text for clarity */
+    -fx-border-color: transparent; /* No distracting borders */
+    -fx-font-weight: bold; /* Bold text to make button labels more prominent */
+}
+
+.button:hover {
+    -fx-background-color: #e64a19; /* Darker shade of red-orange on hover for visual feedback */
+    -fx-opacity: 0.85; /* Slightly transparent on hover to give a dynamic feel */
+}
+
+/* Scroll Pane and Content Area */
+.scroll-pane {
+    -fx-background: white; /* White background in the content area for a clean look */
+    -fx-border-color: #cccccc; /* Light grey border for subtle definition */
+}
+
+/* Image View Enhancements */
+.image-view {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.8), 10, 0, 0, 0); /* Shadow effect for image prominence */
+}

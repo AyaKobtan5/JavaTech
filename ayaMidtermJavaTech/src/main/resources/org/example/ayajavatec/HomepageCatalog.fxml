@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.ColorInput?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="facebookBtn" prefHeight="3308.0" prefWidth="862.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.ayajavatec.HomeCC">
+   <children>
+      <Accordion layoutX="165.0" layoutY="438.0" />
+      <ImageView blendMode="MULTIPLY" fitHeight="152.0" fitWidth="191.0" layoutX="365.0" layoutY="-4.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@img/logo.png">
+            </Image>
+         </image>
+      </ImageView>
+      <Text layoutX="250.0" layoutY="464.0" lineSpacing="2.0" stroke="#0d0d0d" strokeType="OUTSIDE" strokeWidth="0.0" text="&quot;Welcome to the ultimate tech destination! Here at our store, we're dedicated to serving tech enthusiasts like you with the latest and greatest in electronic devices and accessories. Whether you're on the hunt for cutting-edge gadgets or need expert repairs, our team is here to meet your every need. Explore our wide selection of accessories designed to amplify your tech experience. Don't hesitate to reach out with any questions - we're committed to ensuring your tech journey is seamless and exhilarating!&quot;  " textAlignment="CENTER" wrappingWidth="334.44478034973145">
+         <font>
+            <Font name="Arial" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="262.0" layoutY="673.0" lineSpacing="2.0" strokeType="OUTSIDE" strokeWidth="0.0" text="&quot;Are you prepared to advance your gaming career?There's nowhere else to look! We have everything you need to improve your gaming, from the best headphones to precise gaming mice and many other electronics. Enter a world of immersive gaming accessories that will make every click, tap, and victory more enjoyable. With our help, update your setup and take control of the gaming world like never before!&quot;" textAlignment="CENTER" wrappingWidth="309.3115873922937">
+         <font>
+            <Font name="System Italic" size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="357.0" layoutY="858.0" strokeType="OUTSIDE" strokeWidth="0.0" text="What We Do?" textAlignment="CENTER" wrappingWidth="136.30751037597656">
+         <font>
+            <Font name="Arial" size="18.0" />
+         </font>
+      </Text>
+      <Text layoutX="256.0" layoutY="909.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Your one- stop shop for customized accessories and tech items in lebanon" textAlignment="CENTER" wrappingWidth="322.21153259277344">
+         <font>
+            <Font name="Avenir Oblique" size="12.0" />
+         </font>
+      </Text>
+      <ImageView blendMode="MULTIPLY" fitHeight="351.0" fitWidth="522.0" layoutX="196.0" layoutY="933.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@img/accessories1.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="380.0" layoutY="1302.0" prefHeight="22.0" prefWidth="88.0" text="Accessories" textAlignment="RIGHT">
+         <font>
+            <Font size="12.0" />
+         </font>
+      </Label>
+      <Label layoutX="319.0" layoutY="1336.0" prefHeight="27.0" prefWidth="225.0" text="Chargers &amp; Power banks" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="21.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="haL" blendMode="MULTIPLY" fitHeight="394.0" fitWidth="747.0" layoutX="89.0" layoutY="2185.0" onMouseClicked="#onClick" pickOnBounds="true">
+         <image>
+            <Image url="@img/IMG_0513.jpg">
+            </Image>
+         </image>
+      </ImageView>
+      <Button id="ShopNow4" layoutX="259.0" layoutY="2493.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="87.0" style="-fx-background-color: black;" text="Shop Here" textAlignment="CENTER">
+         <effect>
+            <ColorInput paint="#141313" />
+         </effect>
+      </Button>
+      <Label layoutX="333.0" layoutY="2611.0" text="Routers &amp; More" textAlignment="CENTER">
+         <font>
+            <Font name="Arial Bold" size="21.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="rmL" blendMode="MULTIPLY" fitHeight="252.0" fitWidth="786.0" layoutX="45.0" layoutY="2652.0" onMouseClicked="#onClick" pickOnBounds="true">
+         <image>
+            <Image url="@img/IMG_0511.jpg" />
+         </image>
+      </ImageView>
+      <Text layoutX="359.0" layoutY="2946.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Our Goal" textAlignment="CENTER">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Text>
+      <Text layoutX="277.0" layoutY="2991.0" lineSpacing="2.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Find incredible pricing on unmatched quality!You'll get the finest deal available thanks to our carefully chosen collection of premium products. Enjoy shopping at a higher level with our great selection and affordable prices." textAlignment="CENTER" wrappingWidth="254.73593011035985">
+         <font>
+            <Font name="Baghdad Regular" size="12.0" />
+         </font>
+      </Text>
+      <Line endX="263.51116943359375" endY="1.861083984375" layoutX="409.0" layoutY="3120.0" startX="-275.61181640625" startY="1.861083984375" />
+      <Line endX="263.51116943359375" endY="1.861083984375" layoutX="408.0" layoutY="3184.0" startX="-275.61181640625" startY="1.861083984375" />
+      <ImageView fitHeight="321.0" fitWidth="656.0" layoutX="196.0" layoutY="117.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="197.33999633789062">
+         <image>
+            <Image url="@img/iStock-1428271936.jpg" />
+         </image>
+      </ImageView>
+      <Button id="facebookBtn" layoutX="208.0" layoutY="3141.0" minWidth="30.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="82.0" text="Facebook" />
+      <Button id="whatsappBtn" layoutX="352.0" layoutY="3141.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="78.0" style="-fx-background-color: lightgreen;" text="Whatsapp" />
+      <Button id="instagramBtn" layoutX="500.0" layoutY="3141.0" minWidth="30.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="82.0" style="-fx-background-color: AA336A;" text="Instagram" />
+      <ImageView fx:id="accL" blendMode="MULTIPLY" fitHeight="252.0" fitWidth="739.0" layoutX="62.0" layoutY="1374.0" onMouseClicked="#onClick" pickOnBounds="true">
+         <image>
+            <Image url="@img/IMG_0510.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="sdL" blendMode="MULTIPLY" fitHeight="351.0" fitWidth="747.0" layoutX="51.0" layoutY="1778.0" onMouseClicked="#onClick" pickOnBounds="true">
+         <image>
+            <Image url="@img/IMG_0512.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="331.0" layoutY="1740.0" prefHeight="26.0" prefWidth="240.0" text="Headphones &amp; Airpods">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="403.0" prefWidth="766.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.ayajavatec.LoginC">
+   <children>
+      <ImageView fitHeight="418.0" fitWidth="767.0" layoutX="-1.0" layoutY="-6.0" pickOnBounds="true">
+         <image>
+            <Image url="@img/technology-background-creative-hitech-geometric-pattern-gray-white-overall-composition_262356-546.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="482.0" layoutY="76.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LOGIN HERE" textAlignment="CENTER" wrappingWidth="235.577880859375">
+         <font>
+            <Font name="System Bold" size="29.0" />
+         </font>
+      </Text>
+      <Button id="loginbtn" layoutX="539.0" layoutY="251.0" mnemonicParsing="false" onAction="#onLogInClick" prefHeight="31.0" prefWidth="127.0" text="login" />
+      <Hyperlink id="NewUser" layoutX="629.0" layoutY="323.0" onAction="#onSignUpClick" prefHeight="22.0" prefWidth="124.0" text="New user? Sign up" textFill="#141414">
+         <font>
+            <Font name="System Italic" size="12.0" />
+         </font>
+      </Hyperlink>
+      <TextField id="PasswordTextField" fx:id="passwordI" layoutX="511.0" layoutY="183.0" prefHeight="42.0" prefWidth="180.0" promptText="Password" style="-fx-background-color: white;" />
+      <TextField id="emailTextField" fx:id="emailI" layoutX="512.0" layoutY="116.0" prefHeight="41.0" prefWidth="179.0" promptText="email" style="-fx-background-color: white;" />
+      <ImageView blendMode="MULTIPLY" fitHeight="337.0" fitWidth="361.0" layoutX="61.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@img/logo.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="61.0" fitWidth="51.0" layoutX="447.0" layoutY="118.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@img/mailIcon.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="30.0" fitWidth="33.0" layoutX="460.0" layoutY="190.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@img/passwordIcon.png" />
+         </image>
+      </ImageView>
+      
+
+   </children>
+</AnchorPane>
